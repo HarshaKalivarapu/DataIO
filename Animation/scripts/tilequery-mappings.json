@@ -1,0 +1,531 @@
+{
+  "found": [],
+  "notFound": [
+    {
+      "name": "Hamilton Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Recreation and Physical Activity Center",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "CBEC",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Graves Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Rhodes Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "James Outpatient Care",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Schottenstein Center",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Fisher Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Woody Hayes Athletic Center",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Ohio Stadium",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Evans Laboratory",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Riffe Building",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Brain and Spine Hospital",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Morehouse Medical Plaza, Martha - Concourse",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Postle Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Kottman Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Scott Laboratory",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Morrill Tower",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Rightmire Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Celeste Laboratory of Chemistry",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Bevis Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Hopkins Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Howlett Greenhouses",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Newman and Wolfrom Laboratory of Chemistry",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Smith Laboratory",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Covelli Center",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Drackett Tower",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Arps Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Institute for Behavioral Medicine Research",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Fawcett Center for Tomorrow",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Mershon Auditorium",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Parking Garage - Tuttle Park Pl",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Jones Tower",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Taylor Tower",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Atwell Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Dodd Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Sullivant Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Goss Laboratory",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Kennedy Commons",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Enarson Classroom Building",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Pressey Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Cunz Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Biological Sciences Greenhouses",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Research Center",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Scott Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Davis Heart and Lung Research Institute",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Sherman Studio Art Center",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Stores and Receiving",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Morehouse Medical Plaza, Martha - Pavilion",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Biotechnology Support Facility",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Newton Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "French Field House",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Lincoln Tower",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Wilce Student Health Center",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Meiling Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Library Book Depository",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Schoenbaum Undergrad Program Bldg",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Derby Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Schumaker Student-Athlete Development Complex",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Blackwell Inn",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Galbreath Equine Center",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Ty Tucker Tennis Center",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Service Building Annex",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Central Sterile Supply",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Central Service Building",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Busch House",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Ackerman Rd, 700",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "McCorkle Aquatic Pavilion",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Water Treatment Building",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Kinnear Rd, 1315",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Blankenship Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Morehouse Medical Plaza, Martha - Tower",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Weigel Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Printing Facility",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Hale Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Kinnear Rd, 1165",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Denney Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Bricker Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Mershon Center",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Prior Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Northwood-High Building",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Parking Garage - Gateway E",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Converse Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Howlett Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Parking Garage - SafeAuto Hospitals",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Mathematics Building",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Longaberger Alumni House",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Paterson Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Mount Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Bolz Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Child Care Center",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Cockins Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "McCampbell Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Dulles Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Evans Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Archer House",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Buckeye Village Community Center",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Bulk Chemical Warehouse",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Kinnear Rd, 1100",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "North Recreation Center",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "ElectroScience Laboratory Complex",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Jesse Owens Memorial Stadium",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Heffner Wetland Research and Education",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Smith Electrical Substation",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Jesse Owens Recreation Center South",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Athletic Maintenance",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Kinnear Rd, 960",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Bradley Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "ElectroScience Laboratory",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Campus Shop",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Hayes Hall",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Morrison Tower",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Davis Medical Research Center",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "William Hall Complex - Worthington Building",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Gateway F - North",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Parking Garage - Ohio Union North",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Power House",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Recreation Field Support and Utility",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Poultry Brooding House 2",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Kuhn Honors and Scholars House",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Kinnear Rd, 1224",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Parking Garage - Northwest",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Gateway F - South",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Pennsylvania Place",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Field Hockey and Outdoor Tennis Office",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Fechko Alumnae Scholarship House",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Satellite Communications Facility",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Animal House Kinnear Research Center",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Hanley Alumnae Scholarship House",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Poultry Breeding House 3",
+      "reason": "No building found at coordinates"
+    },
+    {
+      "name": "Zoology Research Laboratory",
+      "reason": "No building found at coordinates"
+    }
+  ],
+  "alreadyNamed": [],
+  "errors": []
+}

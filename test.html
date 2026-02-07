@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>OSU Digital Twin (Self-Contained)</title>
+    <meta name="viewport" content="initial-scale=1,maximum-scale=1,user-scalable=no">
+    <link href="https://api.mapbox.com/mapbox-gl-js/v3.1.2/mapbox-gl.css" rel="stylesheet">
+    <script src="https://api.mapbox.com/mapbox-gl-js/v3.1.2/mapbox-gl.js"></script>
+    <style>
+        body { margin: 0; padding: 0; background: #000; }
+        #map { position: absolute; top: 0; bottom: 0; width: 100%; }
+        
+        /* UI Overlay */
+        #controls {
+            position: absolute; top: 20px; left: 20px;
+            background: rgba(20, 20, 20, 0.9); color: white;
+            padding: 20px; border-radius: 12px; width: 260px;
+            font-family: sans-serif; border: 1px solid #333;
+            z-index: 10; /* Ensure it sits on top */
+        }
+        button {
+            background: #333; color: #fff; border: 1px solid #555;
+            padding: 10px; width: 100%; cursor: pointer; border-radius: 6px;
+            margin-bottom: 8px;
+        }
+        button:hover { background: #444; }
+        button.active { background: #00e5ff; color: #000; font-weight: bold; border: none;}
+    </style>
+</head>
+<body>
+
+<div id="map"></div>
+
+<div id="controls">
+    <h2 style="margin-top:0;">OSU Digital Twin</h2>
+    <p style="color:#aaa; font-size:14px;">Visualization Test</p>
+    <button id="btn-elec" class="active" onclick="setUtility('electricity')">ELECTRICITY</button>
+    <button id="btn-steam" onclick="setUtility('steam')">STEAM</button>
+    <div id="info" style="margin-top:15px; color:#00e5ff; display:none;">
+        Selected: <b id="b-name"></b>
+    </div>
+</div>
+
+<script>
+    // 1. PASTE YOUR TOKEN HERE
+    mapboxgl.accessToken = 'pk.eyJ1IjoiaGFyc2hha2FsIiwiYSI6ImNtbGNraHkxaDA5a3czY3B4djBxdWdwcGgifQ.HIae6FkD_M3TEcWbdfn6Nw'; 
+
+    // 2. MOCK DATA (Embedded)
+    const mockData = {
+        "type": "FeatureCollection",
+        "features": [
+            {
+                "type": "Feature",
+                "properties": { "buildingName": "Mount Hall", "height": 40, "electricity": 250, "steam": 50 },
+                "geometry": { 
+                    "type": "Polygon", 
+                    "coordinates": [[
+                        [-83.037, 40.004], [-83.036, 40.004], 
+                        [-83.036, 40.005], [-83.037, 40.005], 
+                        [-83.037, 40.004]
+                    ]] 
+                }
+            },
+            {
+                "type": "Feature",
+                "properties": { "buildingName": "Thompson Library", "height": 60, "electricity": 120, "steam": 200 },
+                "geometry": { 
+                    "type": "Polygon", 
+                    "coordinates": [[
+                        [-83.013, 39.999], [-83.012, 39.999], 
+                        [-83.012, 40.000], [-83.013, 40.000], 
+                        [-83.013, 39.999]
+                    ]] 
+                }
+            }
+        ]
+    };
+
+    const map = new mapboxgl.Map({
+        container: 'map',
+        style: 'mapbox://styles/mapbox/dark-v11',
+        center: [-83.015, 40.000], 
+        zoom: 14.5,
+        pitch: 60, 
+        bearing: -15,
+        antialias: true
+    });
+
+    // --- NEW: Create a popup, but don't add it to the map yet ---
+    const popup = new mapboxgl.Popup({
+        closeButton: false,
+        closeOnClick: false
+    });
+
+    map.on('load', () => {
+        // A. STANDARD 3D BUILDINGS
+        const layers = map.getStyle().layers;
+        const labelLayerId = layers.find(l => l.type === 'symbol' && l.layout['text-field']).id;
+
+        map.addLayer({
+            'id': '3d-buildings',
+            'source': 'composite',
+            'source-layer': 'building',
+            'filter': ['==', 'extrude', 'true'],
+            'type': 'fill-extrusion',
+            'minzoom': 13,
+            'paint': {
+                'fill-extrusion-color': '#444', 
+                'fill-extrusion-height': ['get', 'height'],
+                'fill-extrusion-base': ['get', 'min_height'],
+                'fill-extrusion-opacity': 0.4 
+            }
+        }, labelLayerId);
+
+        // B. YOUR DATA FOG
+        map.addSource('campus-data', {
+            'type': 'geojson',
+            'data': mockData
+        });
+
+        map.addLayer({
+            'id': 'energy-fog',
+            'type': 'fill-extrusion',
+            'source': 'campus-data',
+            'paint': {
+                'fill-extrusion-color': [
+                    'interpolate', ['linear'], ['get', 'electricity'],
+                    0, 'rgba(0,0,0,0)', 
+                    100, '#00e5ff', 
+                    300, '#ff0055'
+                ],
+                'fill-extrusion-height': ['*', ['get', 'height'], 1.1], 
+                'fill-extrusion-opacity': 0.8
+            }
+        });
+        
+        // --- C. HOVER INTERACTION (The "Tooltip") ---
+        map.on('mouseenter', 'energy-fog', (e) => {
+            // Change the cursor style as a UI cue
+            map.getCanvas().style.cursor = 'pointer';
+
+            // Get coordinates and properties
+            const coordinates = e.lngLat;
+            const description = `<strong style="color:#333">${e.features[0].properties.buildingName}</strong>`;
+
+            // Populate the popup and set its coordinates
+            popup.setLngLat(coordinates).setHTML(description).addTo(map);
+        });
+
+        map.on('mouseleave', 'energy-fog', () => {
+            map.getCanvas().style.cursor = '';
+            popup.remove(); // Hide popup when mouse leaves
+        });
+
+        // --- D. CLICK INTERACTION (The "Cinematic Swoop") ---
+        map.on('click', 'energy-fog', (e) => {
+            const feature = e.features[0];
+            const props = feature.properties;
+            
+            // 1. Update the UI Panel (Optional)
+            document.getElementById('info').style.display = 'block';
+            document.getElementById('b-name').innerText = props.buildingName;
+
+            // 2. The Cinematic Fly-To
+            map.flyTo({
+                center: e.lngLat,   // Target the building
+                zoom: 17,           // Zoom level (17 is very close)
+                pitch: 80,          // TILT: 0 is top-down, 80 is almost street-level side view
+                bearing: map.getBearing() + 45, // Rotate the camera 45 degrees for effect
+                speed: 0.8,         // Speed: Lower is slower/smoother
+                curve: 1,           // Curve: Controls the "zoom out then in" arc
+                essential: true 
+            });
+        });
+    });
+
+    function setUtility(util) {
+        const colors = util === 'electricity' 
+            ? [0, 'rgba(0,0,0,0)', 100, '#00e5ff', 300, '#ff0055'] 
+            : [0, 'rgba(0,0,0,0)', 50, '#ffffff', 250, '#ffaa00']; 
+        
+        map.setPaintProperty('energy-fog', 'fill-extrusion-color', [
+            'interpolate', ['linear'], ['get', util], ...colors
+        ]);
+
+        document.getElementById('btn-elec').className = util === 'electricity' ? 'active' : '';
+        document.getElementById('btn-steam').className = util === 'steam' ? 'active' : '';
+    }
+</script>
+</body>
+</html>

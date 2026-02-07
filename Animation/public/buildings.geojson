@@ -1,0 +1,90 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "buildingName": "Mount Hall",
+        "height": 40,
+        "electricity": 250,
+        "steam": 50
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-83.037, 40.004], [-83.036, 40.004],
+          [-83.036, 40.005], [-83.037, 40.005],
+          [-83.037, 40.004]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "buildingName": "Thompson Library",
+        "height": 60,
+        "electricity": 120,
+        "steam": 200
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-83.013, 39.999], [-83.012, 39.999],
+          [-83.012, 40.000], [-83.013, 40.000],
+          [-83.013, 39.999]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "buildingName": "RPAC",
+        "height": 35,
+        "electricity": 400,
+        "steam": 150
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-83.0185, 39.9995], [-83.0170, 39.9995],
+          [-83.0170, 40.0010], [-83.0185, 40.0010],
+          [-83.0185, 39.9995]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "buildingName": "Physics Research Building",
+        "height": 50,
+        "electricity": 350,
+        "steam": 300
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-83.0155, 40.0015], [-83.0145, 40.0015],
+          [-83.0145, 40.0025], [-83.0155, 40.0025],
+          [-83.0155, 40.0015]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "buildingName": "Ohio Union",
+        "height": 25,
+        "electricity": 180,
+        "steam": 80
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-83.0095, 39.9975], [-83.0080, 39.9975],
+          [-83.0080, 39.9990], [-83.0095, 39.9990],
+          [-83.0095, 39.9975]
+        ]]
+      }
+    }
+  ]
+}

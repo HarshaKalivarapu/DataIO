@@ -1,0 +1,2212 @@
+[
+  {
+    "name": "William Oxley Thompson Memorial Library",
+    "center": {
+      "lat": 39.9992572,
+      "lng": -83.0148821
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 30172308
+  },
+  {
+    "name": "Ohio Union North Parking Garage",
+    "center": {
+      "lat": 39.9988872,
+      "lng": -83.0089344
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 30172346
+  },
+  {
+    "name": "Arps Garage",
+    "center": {
+      "lat": 40.0027788,
+      "lng": -83.0099757
+    },
+    "height": null,
+    "levels": 6,
+    "osmId": 30172348
+  },
+  {
+    "name": "Phoenix Theatres",
+    "center": {
+      "lat": 39.9959516,
+      "lng": -83.0278686
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 30266701
+  },
+  {
+    "name": "Target",
+    "center": {
+      "lat": 39.9938288,
+      "lng": -83.0275625
+    },
+    "height": null,
+    "levels": 1,
+    "osmId": 30266709
+  },
+  {
+    "name": "The Capital Grille",
+    "center": {
+      "lat": 39.9966858,
+      "lng": -83.0264229
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 30266745
+  },
+  {
+    "name": "Bravo",
+    "center": {
+      "lat": 39.9962962,
+      "lng": -83.0257797
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 30266748
+  },
+  {
+    "name": "Tuttle Park Place Garage",
+    "center": {
+      "lat": 40.0028646,
+      "lng": -83.0171588
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 38911610
+  },
+  {
+    "name": "Northwest Garage",
+    "center": {
+      "lat": 40.0029586,
+      "lng": -83.0161957
+    },
+    "height": null,
+    "levels": 6,
+    "osmId": 38911612
+  },
+  {
+    "name": "Math Tower",
+    "center": {
+      "lat": 40.0015183,
+      "lng": -83.0144155
+    },
+    "height": null,
+    "levels": 8,
+    "osmId": 38917471
+  },
+  {
+    "name": "Morrill Tower",
+    "center": {
+      "lat": 40.0000442,
+      "lng": -83.021886
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 43397984
+  },
+  {
+    "name": "Lincoln Tower",
+    "center": {
+      "lat": 39.9984743,
+      "lng": -83.0219706
+    },
+    "height": null,
+    "levels": 24,
+    "osmId": 43397985
+  },
+  {
+    "name": "Recreation & Physical Activity Center",
+    "center": {
+      "lat": 39.999592,
+      "lng": -83.0184179
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 48208477
+  },
+  {
+    "name": "University Hall",
+    "center": {
+      "lat": 40.0005444,
+      "lng": -83.0144218
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 50058180
+  },
+  {
+    "name": "Dulles Hall",
+    "center": {
+      "lat": 40.0011104,
+      "lng": -83.0144093
+    },
+    "height": null,
+    "levels": 4,
+    "osmId": 50058181
+  },
+  {
+    "name": "Plumb Hall",
+    "center": {
+      "lat": 40.0035599,
+      "lng": -83.0266743
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 60822819
+  },
+  {
+    "name": "Kottman Hall",
+    "center": {
+      "lat": 40.0025459,
+      "lng": -83.0268597
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 60822820
+  },
+  {
+    "name": "Orton Hall",
+    "center": {
+      "lat": 39.9983084,
+      "lng": -83.0119376
+    },
+    "height": null,
+    "levels": 3,
+    "osmId": 140338936
+  },
+  {
+    "name": "Bricker Hall",
+    "center": {
+      "lat": 40.0006318,
+      "lng": -83.013385
+    },
+    "height": null,
+    "levels": 3,
+    "osmId": 140338939
+  },
+  {
+    "name": "Morrison Tower",
+    "center": {
+      "lat": 39.9959062,
+      "lng": -83.0126968
+    },
+    "height": null,
+    "levels": 10,
+    "osmId": 154204173
+  },
+  {
+    "name": "Mack Hall",
+    "center": {
+      "lat": 39.9960205,
+      "lng": -83.0142386
+    },
+    "height": null,
+    "levels": 4,
+    "osmId": 154204174
+  },
+  {
+    "name": "Baker Hall",
+    "center": {
+      "lat": 39.9964545,
+      "lng": -83.0103614
+    },
+    "height": null,
+    "levels": 4,
+    "osmId": 154204179
+  },
+  {
+    "name": "Baker Systems Engineering Building",
+    "center": {
+      "lat": 40.0015965,
+      "lng": -83.0159137
+    },
+    "height": 16,
+    "levels": 4,
+    "osmId": 154204210
+  },
+  {
+    "name": "Bolz Hall",
+    "center": {
+      "lat": 40.0031503,
+      "lng": -83.0150711
+    },
+    "height": 16,
+    "levels": 4,
+    "osmId": 154204218
+  },
+  {
+    "name": "Celeste Laboratory of Chemistry",
+    "center": {
+      "lat": 40.0027104,
+      "lng": -83.0117975
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204357
+  },
+  {
+    "name": "Enarson Classroom Building",
+    "center": {
+      "lat": 40.002195,
+      "lng": -83.0168496
+    },
+    "height": null,
+    "levels": 4,
+    "osmId": 154204363
+  },
+  {
+    "name": "Cockins Hall",
+    "center": {
+      "lat": 40.0012561,
+      "lng": -83.015025
+    },
+    "height": null,
+    "levels": 5,
+    "osmId": 154204365
+  },
+  {
+    "name": "Converse Hall",
+    "center": {
+      "lat": 40.0051052,
+      "lng": -83.0174942
+    },
+    "height": null,
+    "levels": 3,
+    "osmId": 154204386
+  },
+  {
+    "name": "Cunz Hall",
+    "center": {
+      "lat": 39.9986675,
+      "lng": -83.0170279
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204387
+  },
+  {
+    "name": "Denney Hall",
+    "center": {
+      "lat": 40.0013193,
+      "lng": -83.012536
+    },
+    "height": null,
+    "levels": 5,
+    "osmId": 154204395
+  },
+  {
+    "name": "Newman & Wolfrom Lab of Chemistry",
+    "center": {
+      "lat": 40.0024131,
+      "lng": -83.0112678
+    },
+    "height": null,
+    "levels": 3,
+    "osmId": 154204411
+  },
+  {
+    "name": "Faculty Club",
+    "center": {
+      "lat": 39.9982311,
+      "lng": -83.0127164
+    },
+    "height": null,
+    "levels": 3,
+    "osmId": 154204412
+  },
+  {
+    "name": "French Field House",
+    "center": {
+      "lat": 40.0054059,
+      "lng": -83.0204161
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204420
+  },
+  {
+    "name": "OSU Veterinary Medical Center",
+    "center": {
+      "lat": 40.000896,
+      "lng": -83.0279271
+    },
+    "height": null,
+    "levels": 3,
+    "osmId": 154204424
+  },
+  {
+    "name": "Goss Laboratory",
+    "center": {
+      "lat": 40.0000534,
+      "lng": -83.0275489
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204426
+  },
+  {
+    "name": "Graves Hall",
+    "center": {
+      "lat": 39.9938834,
+      "lng": -83.0157555
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204429
+  },
+  {
+    "name": "Hayes Hall",
+    "center": {
+      "lat": 40.0005989,
+      "lng": -83.0111558
+    },
+    "height": null,
+    "levels": 3,
+    "osmId": 154204440
+  },
+  {
+    "name": "Hitchcock Hall",
+    "center": {
+      "lat": 40.0035177,
+      "lng": -83.0152041
+    },
+    "height": 16,
+    "levels": 4,
+    "osmId": 154204443
+  },
+  {
+    "name": "Hopkins Hall",
+    "center": {
+      "lat": 40.0007919,
+      "lng": -83.0114205
+    },
+    "height": null,
+    "levels": 5,
+    "osmId": 154204447
+  },
+  {
+    "name": "Howlett Greenhouse",
+    "center": {
+      "lat": 40.0020947,
+      "lng": -83.0283544
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204448
+  },
+  {
+    "name": "Howlett Hall",
+    "center": {
+      "lat": 40.0027434,
+      "lng": -83.0281247
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204451
+  },
+  {
+    "name": "Hughes Hall",
+    "center": {
+      "lat": 40.0008621,
+      "lng": -83.0108287
+    },
+    "height": null,
+    "levels": 3,
+    "osmId": 154204452
+  },
+  {
+    "name": "Independence Hall",
+    "center": {
+      "lat": 40.0003705,
+      "lng": -83.0157673
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204455
+  },
+  {
+    "name": "Jesse Owens Recreation Center North",
+    "center": {
+      "lat": 40.0059348,
+      "lng": -83.0150366
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204458
+  },
+  {
+    "name": "Jesse Owens Recreation Center South",
+    "center": {
+      "lat": 39.9950128,
+      "lng": -83.0118609
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204466
+  },
+  {
+    "name": "Drinko Hall",
+    "center": {
+      "lat": 39.9960997,
+      "lng": -83.0084502
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204472
+  },
+  {
+    "name": "Kuhn Honors and Scholars House",
+    "center": {
+      "lat": 39.9973462,
+      "lng": -83.0133805
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204523
+  },
+  {
+    "name": "Lazenby Hall",
+    "center": {
+      "lat": 39.9985831,
+      "lng": -83.0157331
+    },
+    "height": null,
+    "levels": 4,
+    "osmId": 154204534
+  },
+  {
+    "name": "MacQuigg Laboratory",
+    "center": {
+      "lat": 40.0035431,
+      "lng": -83.0116623
+    },
+    "height": null,
+    "levels": 6,
+    "osmId": 154204554
+  },
+  {
+    "name": "McCampbell Hall",
+    "center": {
+      "lat": 39.9935797,
+      "lng": -83.0205487
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204562
+  },
+  {
+    "name": "McCracken Power Plant",
+    "center": {
+      "lat": 40.0011806,
+      "lng": -83.0168101
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204567
+  },
+  {
+    "name": "McPherson Chemical Laboratory",
+    "center": {
+      "lat": 40.0025398,
+      "lng": -83.0123297
+    },
+    "height": 20,
+    "levels": 5,
+    "osmId": 154204575
+  },
+  {
+    "name": "Meiling Hall",
+    "center": {
+      "lat": 39.994133,
+      "lng": -83.0168883
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204604
+  },
+  {
+    "name": "Mendenhall Laboratory",
+    "center": {
+      "lat": 39.9984174,
+      "lng": -83.011121
+    },
+    "height": null,
+    "levels": 3,
+    "osmId": 154204609
+  },
+  {
+    "name": "Mershon Auditorium",
+    "center": {
+      "lat": 40.0005593,
+      "lng": -83.0089027
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204611
+  },
+  {
+    "name": "Newton Hall",
+    "center": {
+      "lat": 39.9940039,
+      "lng": -83.0148278
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204613
+  },
+  {
+    "name": "Ohio Union",
+    "center": {
+      "lat": 39.9976667,
+      "lng": -83.0086507
+    },
+    "height": null,
+    "levels": 3,
+    "osmId": 154204619
+  },
+  {
+    "name": "Page Hall",
+    "center": {
+      "lat": 39.999164,
+      "lng": -83.0096498
+    },
+    "height": null,
+    "levels": 4,
+    "osmId": 154204623
+  },
+  {
+    "name": "Pomerene Hall",
+    "center": {
+      "lat": 39.9973593,
+      "lng": -83.0144503
+    },
+    "height": null,
+    "levels": 3,
+    "osmId": 154204627
+  },
+  {
+    "name": "Prior Health Sciences Library",
+    "center": {
+      "lat": 39.9947751,
+      "lng": -83.017086
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204631
+  },
+  {
+    "name": "Psychology Building",
+    "center": {
+      "lat": 39.9985208,
+      "lng": -83.0161882
+    },
+    "height": null,
+    "levels": 4,
+    "osmId": 154204633
+  },
+  {
+    "name": "Ramseyer Hall",
+    "center": {
+      "lat": 40.0032604,
+      "lng": -83.0096789
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204635
+  },
+  {
+    "name": "University Hospital",
+    "center": {
+      "lat": 39.9951084,
+      "lng": -83.0179229
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204638
+  },
+  {
+    "name": "Saint John Arena",
+    "center": {
+      "lat": 40.0053463,
+      "lng": -83.0191394
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204645
+  },
+  {
+    "name": "Smith-Steeb Hall",
+    "center": {
+      "lat": 39.9958056,
+      "lng": -83.0094893
+    },
+    "height": null,
+    "levels": 11,
+    "osmId": 154204650
+  },
+  {
+    "name": "Smith Laboratory",
+    "center": {
+      "lat": 40.0024244,
+      "lng": -83.0132847
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204656
+  },
+  {
+    "name": "Stillman Hall",
+    "center": {
+      "lat": 40.001862,
+      "lng": -83.0110308
+    },
+    "height": null,
+    "levels": 4,
+    "osmId": 154204673
+  },
+  {
+    "name": "Sullivant Hall",
+    "center": {
+      "lat": 39.9994583,
+      "lng": -83.0087496
+    },
+    "height": null,
+    "levels": 3,
+    "osmId": 154204675
+  },
+  {
+    "name": "The Blackwell",
+    "center": {
+      "lat": 40.0048326,
+      "lng": -83.0166443
+    },
+    "height": null,
+    "levels": 8,
+    "osmId": 154204679
+  },
+  {
+    "name": "Townshend Hall",
+    "center": {
+      "lat": 39.9997862,
+      "lng": -83.0158048
+    },
+    "height": null,
+    "levels": 4,
+    "osmId": 154204681
+  },
+  {
+    "name": "Davis Heart and Lung Research Institute",
+    "center": {
+      "lat": 39.9956964,
+      "lng": -83.019267
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204685
+  },
+  {
+    "name": "Physics Research Building",
+    "center": {
+      "lat": 40.0033807,
+      "lng": -83.0142223
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204714
+  },
+  {
+    "name": "Ross Heart Hospital",
+    "center": {
+      "lat": 39.9945209,
+      "lng": -83.0184515
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204721
+  },
+  {
+    "name": "Gerlach Hall",
+    "center": {
+      "lat": 40.0048764,
+      "lng": -83.0149592
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204725
+  },
+  {
+    "name": "Agricultural Engineering Building",
+    "center": {
+      "lat": 40.0054534,
+      "lng": -83.0248434
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204727
+  },
+  {
+    "name": "Aronoff Laboratory",
+    "center": {
+      "lat": 39.9967746,
+      "lng": -83.0168017
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204734
+  },
+  {
+    "name": "Schoenbaum Hall",
+    "center": {
+      "lat": 40.0043815,
+      "lng": -83.0148195
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204737
+  },
+  {
+    "name": "Evans Laboratory",
+    "center": {
+      "lat": 40.0027014,
+      "lng": -83.0110894
+    },
+    "height": null,
+    "levels": 5,
+    "osmId": 154204745
+  },
+  {
+    "name": "Harding Hospital",
+    "center": {
+      "lat": 39.9956388,
+      "lng": -83.0200184
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204750
+  },
+  {
+    "name": "Hamilton Hall",
+    "center": {
+      "lat": 39.9949207,
+      "lng": -83.0156372
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204758
+  },
+  {
+    "name": "Mason Hall",
+    "center": {
+      "lat": 40.0044393,
+      "lng": -83.0154357
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204764
+  },
+  {
+    "name": "Ohio State Ice Rink",
+    "center": {
+      "lat": 40.0053028,
+      "lng": -83.0183299
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204766
+  },
+  {
+    "name": "Haverfield House",
+    "center": {
+      "lat": 40.0041263,
+      "lng": -83.011626
+    },
+    "height": null,
+    "levels": 4,
+    "osmId": 154204776
+  },
+  {
+    "name": "Halloran House",
+    "center": {
+      "lat": 40.0045703,
+      "lng": -83.0103667
+    },
+    "height": null,
+    "levels": 4,
+    "osmId": 154204778
+  },
+  {
+    "name": "Tzagournis Medical Research Facility",
+    "center": {
+      "lat": 39.9964392,
+      "lng": -83.0187514
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204781
+  },
+  {
+    "name": "Maintenance Building",
+    "center": {
+      "lat": 40.0022168,
+      "lng": -83.0175482
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204784
+  },
+  {
+    "name": "Siebert Hall",
+    "center": {
+      "lat": 39.9958956,
+      "lng": -83.0122724
+    },
+    "height": null,
+    "levels": 10,
+    "osmId": 154204789
+  },
+  {
+    "name": "Parker Food Science and Technology Building",
+    "center": {
+      "lat": 40.0029204,
+      "lng": -83.0287077
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204791
+  },
+  {
+    "name": "Archer House",
+    "center": {
+      "lat": 40.0053095,
+      "lng": -83.0140718
+    },
+    "height": null,
+    "levels": 4,
+    "osmId": 154204796
+  },
+  {
+    "name": "Animal Science Building",
+    "center": {
+      "lat": 40.003636,
+      "lng": -83.0286652
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204801
+  },
+  {
+    "name": "Biological Science Building",
+    "center": {
+      "lat": 39.9965017,
+      "lng": -83.020088
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204802
+  },
+  {
+    "name": "Biomedical Research Tower",
+    "center": {
+      "lat": 39.9965198,
+      "lng": -83.019393
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204803
+  },
+  {
+    "name": "209 W. 18th Avenue",
+    "center": {
+      "lat": 40.0015514,
+      "lng": -83.0141608
+    },
+    "height": 8,
+    "levels": 2,
+    "osmId": 154204804
+  },
+  {
+    "name": "Creative Living Center",
+    "center": {
+      "lat": 39.9945428,
+      "lng": -83.0112653
+    },
+    "height": null,
+    "levels": 1,
+    "osmId": 154204805
+  },
+  {
+    "name": "18th Avenue Library",
+    "center": {
+      "lat": 40.0016367,
+      "lng": -83.0133412
+    },
+    "height": 16,
+    "levels": 5,
+    "osmId": 154204806
+  },
+  {
+    "name": "Pfahl Hall",
+    "center": {
+      "lat": 40.0043488,
+      "lng": -83.0164728
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204809
+  },
+  {
+    "name": "Smith Electrical Substation",
+    "center": {
+      "lat": 40.0010966,
+      "lng": -83.0176022
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204810
+  },
+  {
+    "name": "Norton House",
+    "center": {
+      "lat": 40.0047846,
+      "lng": -83.0139386
+    },
+    "height": null,
+    "levels": 4,
+    "osmId": 154204812
+  },
+  {
+    "name": "Barrett House",
+    "center": {
+      "lat": 40.0046769,
+      "lng": -83.011078
+    },
+    "height": null,
+    "levels": 4,
+    "osmId": 154204814
+  },
+  {
+    "name": "Taylor Tower",
+    "center": {
+      "lat": 40.005747,
+      "lng": -83.0106719
+    },
+    "height": null,
+    "levels": 13,
+    "osmId": 154204816
+  },
+  {
+    "name": "Drackett Tower",
+    "center": {
+      "lat": 40.0055708,
+      "lng": -83.0135532
+    },
+    "height": null,
+    "levels": 12,
+    "osmId": 154204818
+  },
+  {
+    "name": "Jones Tower",
+    "center": {
+      "lat": 40.0053333,
+      "lng": -83.0120103
+    },
+    "height": null,
+    "levels": 13,
+    "osmId": 154204820
+  },
+  {
+    "name": "Houck House",
+    "center": {
+      "lat": 40.0051766,
+      "lng": -83.0111821
+    },
+    "height": null,
+    "levels": 5,
+    "osmId": 154204821
+  },
+  {
+    "name": "Adventure Recreation Center",
+    "center": {
+      "lat": 40.0026398,
+      "lng": -83.0318973
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154204831
+  },
+  {
+    "name": "Mount Hall",
+    "center": {
+      "lat": 40.0040668,
+      "lng": -83.0367823
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 154215398
+  },
+  {
+    "name": "Ohio Stater Mall",
+    "center": {
+      "lat": 40.0044602,
+      "lng": -83.0085373
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 156336555
+  },
+  {
+    "name": "Arps Hall",
+    "center": {
+      "lat": 40.0019542,
+      "lng": -83.0094335
+    },
+    "height": null,
+    "levels": 3,
+    "osmId": 156337669
+  },
+  {
+    "name": "Caldwell Laboratory",
+    "center": {
+      "lat": 40.0024401,
+      "lng": -83.0150388
+    },
+    "height": 16,
+    "levels": 4,
+    "osmId": 158681433
+  },
+  {
+    "name": "Journalism Building",
+    "center": {
+      "lat": 40.0019987,
+      "lng": -83.0150373
+    },
+    "height": 16,
+    "levels": 4,
+    "osmId": 158684152
+  },
+  {
+    "name": "Central Service Building",
+    "center": {
+      "lat": 40.0018136,
+      "lng": -83.016621
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 158686845
+  },
+  {
+    "name": "Mathematics Building",
+    "center": {
+      "lat": 40.0014886,
+      "lng": -83.0147496
+    },
+    "height": null,
+    "levels": 5,
+    "osmId": 158694852
+  },
+  {
+    "name": "Wilce Student Health Center",
+    "center": {
+      "lat": 39.9995316,
+      "lng": -83.0164244
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 158702631
+  },
+  {
+    "name": "Physical Activity and Education Services",
+    "center": {
+      "lat": 39.999737,
+      "lng": -83.0170926
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 158711263
+  },
+  {
+    "name": "Student Academic Services Building",
+    "center": {
+      "lat": 40.005988,
+      "lng": -83.0161461
+    },
+    "height": null,
+    "levels": 6,
+    "osmId": 158734273
+  },
+  {
+    "name": "Lane Avenue Parking Garage",
+    "center": {
+      "lat": 40.0056248,
+      "lng": -83.0161687
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 158734277
+  },
+  {
+    "name": "Fisher Hall",
+    "center": {
+      "lat": 40.0048953,
+      "lng": -83.0160784
+    },
+    "height": null,
+    "levels": 8,
+    "osmId": 158742503
+  },
+  {
+    "name": "Agricultural Administration Building",
+    "center": {
+      "lat": 40.005436,
+      "lng": -83.0272119
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 160500615
+  },
+  {
+    "name": "Mendoza House",
+    "center": {
+      "lat": 40.0043048,
+      "lng": -83.0141961
+    },
+    "height": null,
+    "levels": 4,
+    "osmId": 160626242
+  },
+  {
+    "name": "The Varsity Club",
+    "center": {
+      "lat": 40.0066445,
+      "lng": -83.0169767
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 161308319
+  },
+  {
+    "name": "Newman Center",
+    "center": {
+      "lat": 40.0064412,
+      "lng": -83.0110319
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 161310800
+  },
+  {
+    "name": "Ornamental Plant Germplasm Center",
+    "center": {
+      "lat": 40.0020863,
+      "lng": -83.0277236
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 161311532
+  },
+  {
+    "name": "Women's Field House",
+    "center": {
+      "lat": 39.9981174,
+      "lng": -83.0210666
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 162848152
+  },
+  {
+    "name": "Ohio Union South Parking Garage",
+    "center": {
+      "lat": 39.9983604,
+      "lng": -83.0088221
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 162877497
+  },
+  {
+    "name": "Neil Avenue Garage",
+    "center": {
+      "lat": 39.9976298,
+      "lng": -83.017432
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 162932157
+  },
+  {
+    "name": "SAFEAUTO Hospitals Garage",
+    "center": {
+      "lat": 39.9934358,
+      "lng": -83.0182685
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 162932204
+  },
+  {
+    "name": "Barnes & Noble",
+    "center": {
+      "lat": 39.994971,
+      "lng": -83.0272561
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 166951974
+  },
+  {
+    "name": "Old Navy",
+    "center": {
+      "lat": 39.9945401,
+      "lng": -83.0272452
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 166951975
+  },
+  {
+    "name": "Sally Beauty",
+    "center": {
+      "lat": 39.9947097,
+      "lng": -83.0272242
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 166951976
+  },
+  {
+    "name": "Staples",
+    "center": {
+      "lat": 39.995378,
+      "lng": -83.0272371
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 166951977
+  },
+  {
+    "name": "Bath & Body Works",
+    "center": {
+      "lat": 39.9955983,
+      "lng": -83.0269953
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 167030364
+  },
+  {
+    "name": "Park-Stradley Hall",
+    "center": {
+      "lat": 39.9958443,
+      "lng": -83.0106856
+    },
+    "height": null,
+    "levels": 11,
+    "osmId": 231976895
+  },
+  {
+    "name": "The Residence on Tenth",
+    "center": {
+      "lat": 39.9946439,
+      "lng": -83.0129677
+    },
+    "height": null,
+    "levels": 6,
+    "osmId": 232071677
+  },
+  {
+    "name": "Worthington Building",
+    "center": {
+      "lat": 39.9939844,
+      "lng": -83.0125207
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 232071678
+  },
+  {
+    "name": "Dreese Laboratories",
+    "center": {
+      "lat": 40.0021639,
+      "lng": -83.0160291
+    },
+    "height": 32,
+    "levels": 8,
+    "osmId": 300842706
+  },
+  {
+    "name": "Chemical & Biomolecular Engineering Building",
+    "center": {
+      "lat": 40.003419,
+      "lng": -83.0133335
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 331932595
+  },
+  {
+    "name": "James Cancer Hospital and Solove Research Institute",
+    "center": {
+      "lat": 39.9949957,
+      "lng": -83.0196303
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 369777537
+  },
+  {
+    "name": "Atwell Hall",
+    "center": {
+      "lat": 39.9936473,
+      "lng": -83.0187684
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 369946066
+  },
+  {
+    "name": "Panera Bread",
+    "center": {
+      "lat": 39.9939433,
+      "lng": -83.0182484
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 369947416
+  },
+  {
+    "name": "Doan Hall",
+    "center": {
+      "lat": 39.9957227,
+      "lng": -83.0176273
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 370806797
+  },
+  {
+    "name": "University Hospital Pavilion",
+    "center": {
+      "lat": 39.9955926,
+      "lng": -83.016449
+    },
+    "height": null,
+    "levels": 12,
+    "osmId": 370807427
+  },
+  {
+    "name": "Postle Hall",
+    "center": {
+      "lat": 39.9959582,
+      "lng": -83.0161005
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 370807428
+  },
+  {
+    "name": "Fry Hall",
+    "center": {
+      "lat": 39.9946958,
+      "lng": -83.0165803
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 371052457
+  },
+  {
+    "name": "Starling Loving Hall",
+    "center": {
+      "lat": 39.9949735,
+      "lng": -83.0163208
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 371052459
+  },
+  {
+    "name": "South Campus Central Chiller Plant",
+    "center": {
+      "lat": 39.996634,
+      "lng": -83.0214073
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 372894876
+  },
+  {
+    "name": "11th Avenue Garage",
+    "center": {
+      "lat": 39.9951414,
+      "lng": -83.0130164
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 373547727
+  },
+  {
+    "name": "12th Avenue Garage",
+    "center": {
+      "lat": 39.9966663,
+      "lng": -83.0174223
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 373704487
+  },
+  {
+    "name": "Jennings Hall",
+    "center": {
+      "lat": 39.9967631,
+      "lng": -83.015737
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 373705613
+  },
+  {
+    "name": "Torres House",
+    "center": {
+      "lat": 40.0059386,
+      "lng": -83.0136557
+    },
+    "height": null,
+    "levels": 8,
+    "osmId": 375725690
+  },
+  {
+    "name": "Curl Hall",
+    "center": {
+      "lat": 40.0042825,
+      "lng": -83.0109582
+    },
+    "height": null,
+    "levels": 2,
+    "osmId": 375728895
+  },
+  {
+    "name": "Raney House",
+    "center": {
+      "lat": 40.0054702,
+      "lng": -83.0100471
+    },
+    "height": null,
+    "levels": 7,
+    "osmId": 375835942
+  },
+  {
+    "name": "Bowen House",
+    "center": {
+      "lat": 40.0053736,
+      "lng": -83.0094195
+    },
+    "height": null,
+    "levels": 6,
+    "osmId": 375856188
+  },
+  {
+    "name": "Buffalo Wild Wings",
+    "center": {
+      "lat": 40.0062328,
+      "lng": -83.0096171
+    },
+    "height": null,
+    "levels": 2,
+    "osmId": 376256576
+  },
+  {
+    "name": "CVS Pharmacy",
+    "center": {
+      "lat": 40.006359,
+      "lng": -83.0089955
+    },
+    "height": null,
+    "levels": 2,
+    "osmId": 376256577
+  },
+  {
+    "name": "Younkin Success Center",
+    "center": {
+      "lat": 39.9948594,
+      "lng": -83.0141446
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 376709746
+  },
+  {
+    "name": "Blankenship Hall",
+    "center": {
+      "lat": 40.0023411,
+      "lng": -83.0336945
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 376913069
+  },
+  {
+    "name": "Neil Building",
+    "center": {
+      "lat": 39.9938085,
+      "lng": -83.0139304
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 377400312
+  },
+  {
+    "name": "Biosci annex",
+    "center": {
+      "lat": 39.9970591,
+      "lng": -83.0177038
+    },
+    "height": null,
+    "levels": 1,
+    "osmId": 377922810
+  },
+  {
+    "name": "Generator Building",
+    "center": {
+      "lat": 40.0017393,
+      "lng": -83.016912
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 380154470
+  },
+  {
+    "name": "Wiseman Hall",
+    "center": {
+      "lat": 39.9966161,
+      "lng": -83.01826
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 391047205
+  },
+  {
+    "name": "Parks Hall",
+    "center": {
+      "lat": 39.9964715,
+      "lng": -83.0209861
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 393046070
+  },
+  {
+    "name": "Riffe Building",
+    "center": {
+      "lat": 39.9967371,
+      "lng": -83.0203873
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 393046071
+  },
+  {
+    "name": "Shell",
+    "center": {
+      "lat": 40.0064359,
+      "lng": -83.0145703
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 396264917
+  },
+  {
+    "name": "Fechko Alumnae Scholarship House",
+    "center": {
+      "lat": 39.9958292,
+      "lng": -83.0132573
+    },
+    "height": null,
+    "levels": 3,
+    "osmId": 433859940
+  },
+  {
+    "name": "Bradley Hall",
+    "center": {
+      "lat": 39.9965294,
+      "lng": -83.0132446
+    },
+    "height": null,
+    "levels": 4,
+    "osmId": 445050067
+  },
+  {
+    "name": "Paterson Hall",
+    "center": {
+      "lat": 39.996433,
+      "lng": -83.0126055
+    },
+    "height": null,
+    "levels": 4,
+    "osmId": 445050068
+  },
+  {
+    "name": "Kennedy Commons",
+    "center": {
+      "lat": 39.9965521,
+      "lng": -83.0139436
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 445050069
+  },
+  {
+    "name": "Oxley Hall",
+    "center": {
+      "lat": 39.9965423,
+      "lng": -83.0143772
+    },
+    "height": null,
+    "levels": 4,
+    "osmId": 445050070
+  },
+  {
+    "name": "Canfield Hall",
+    "center": {
+      "lat": 39.9959675,
+      "lng": -83.0135393
+    },
+    "height": null,
+    "levels": 4,
+    "osmId": 445050071
+  },
+  {
+    "name": "Nosker House",
+    "center": {
+      "lat": 40.0048529,
+      "lng": -83.0121305
+    },
+    "height": null,
+    "levels": 6,
+    "osmId": 454962351
+  },
+  {
+    "name": "Blackburn House",
+    "center": {
+      "lat": 40.0043033,
+      "lng": -83.0123868
+    },
+    "height": null,
+    "levels": 8,
+    "osmId": 454962354
+  },
+  {
+    "name": "North Recreation Center",
+    "center": {
+      "lat": 40.0052755,
+      "lng": -83.012778
+    },
+    "height": null,
+    "levels": 3,
+    "osmId": 454962355
+  },
+  {
+    "name": "Busch House",
+    "center": {
+      "lat": 40.0046687,
+      "lng": -83.0096127
+    },
+    "height": null,
+    "levels": 7,
+    "osmId": 454962361
+  },
+  {
+    "name": "Houston House",
+    "center": {
+      "lat": 40.0058353,
+      "lng": -83.0117293
+    },
+    "height": null,
+    "levels": 8,
+    "osmId": 454962365
+  },
+  {
+    "name": "Scott House",
+    "center": {
+      "lat": 40.0045041,
+      "lng": -83.0134479
+    },
+    "height": null,
+    "levels": 7,
+    "osmId": 454962372
+  },
+  {
+    "name": "Martha Morehouse Outpatient Care",
+    "center": {
+      "lat": 40.0013385,
+      "lng": -83.0328817
+    },
+    "height": null,
+    "levels": 3,
+    "osmId": 469536656
+  },
+  {
+    "name": "Center for Integrative Medicine",
+    "center": {
+      "lat": 40.0003011,
+      "lng": -83.0341974
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 469590192
+  },
+  {
+    "name": "Lane Terrace",
+    "center": {
+      "lat": 40.0063986,
+      "lng": -83.0118565
+    },
+    "height": null,
+    "levels": 2,
+    "osmId": 480313560
+  },
+  {
+    "name": "Sisson Hall",
+    "center": {
+      "lat": 40.0000369,
+      "lng": -83.0256316
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 503833669
+  },
+  {
+    "name": "Veterinary Medicine Academic Building",
+    "center": {
+      "lat": 39.9995776,
+      "lng": -83.0266658
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 503833670
+  },
+  {
+    "name": "Research Administration",
+    "center": {
+      "lat": 39.9994592,
+      "lng": -83.0337283
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 504843002
+  },
+  {
+    "name": "1900 Kenny Road",
+    "center": {
+      "lat": 39.998403,
+      "lng": -83.0343442
+    },
+    "height": null,
+    "levels": 2,
+    "osmId": 504843006
+  },
+  {
+    "name": "Center for Automotive Research",
+    "center": {
+      "lat": 39.9983317,
+      "lng": -83.0327909
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 504843009
+  },
+  {
+    "name": "Stadium View Apartments",
+    "center": {
+      "lat": 39.998177,
+      "lng": -83.031349
+    },
+    "height": null,
+    "levels": 2,
+    "osmId": 504843012
+  },
+  {
+    "name": "Lennox Flats leasing office",
+    "center": {
+      "lat": 39.9974161,
+      "lng": -83.0307585
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 504843033
+  },
+  {
+    "name": "Rogue Fitness",
+    "center": {
+      "lat": 39.9959425,
+      "lng": -83.0364268
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 504905169
+  },
+  {
+    "name": "East Regional Chilled Water Plant",
+    "center": {
+      "lat": 40.0026476,
+      "lng": -83.0092717
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 511180184
+  },
+  {
+    "name": "Scholars House East",
+    "center": {
+      "lat": 39.9940837,
+      "lng": -83.012898
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 511180185
+  },
+  {
+    "name": "Hanley House",
+    "center": {
+      "lat": 39.9941041,
+      "lng": -83.0131369
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 511180186
+  },
+  {
+    "name": "Pomerene House",
+    "center": {
+      "lat": 39.994101,
+      "lng": -83.0132764
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 511180187
+  },
+  {
+    "name": "Scholars House West",
+    "center": {
+      "lat": 39.9941205,
+      "lng": -83.0135262
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 511180188
+  },
+  {
+    "name": "Donatos Pizza",
+    "center": {
+      "lat": 40.0048132,
+      "lng": -83.0087013
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 527035040
+  },
+  {
+    "name": "The View on High",
+    "center": {
+      "lat": 40.0034928,
+      "lng": -83.0083089
+    },
+    "height": null,
+    "levels": 3,
+    "osmId": 527035059
+  },
+  {
+    "name": "University Baptist Church",
+    "center": {
+      "lat": 40.0064724,
+      "lng": -83.0103646
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 529488384
+  },
+  {
+    "name": "Men's Wearhouse",
+    "center": {
+      "lat": 39.9957921,
+      "lng": -83.0269705
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 532076510
+  },
+  {
+    "name": "Sephora",
+    "center": {
+      "lat": 39.9960532,
+      "lng": -83.0269303
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 532076511
+  },
+  {
+    "name": "Weigel Hall",
+    "center": {
+      "lat": 40.0008373,
+      "lng": -83.0097239
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 537538846
+  },
+  {
+    "name": "Wexner Center for the Arts",
+    "center": {
+      "lat": 40.0006879,
+      "lng": -83.0095032
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 537538847
+  },
+  {
+    "name": "College Traditions",
+    "center": {
+      "lat": 40.0066396,
+      "lng": -83.017148
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 537575908
+  },
+  {
+    "name": "Tom W. Davis Tower",
+    "center": {
+      "lat": 40.0049609,
+      "lng": -83.0129505
+    },
+    "height": 22.86,
+    "levels": null,
+    "osmId": 538597078
+  },
+  {
+    "name": "The Point on Lane",
+    "center": {
+      "lat": 40.0066415,
+      "lng": -83.0165803
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 616413846
+  },
+  {
+    "name": "StateHouse Lane",
+    "center": {
+      "lat": 40.0065426,
+      "lng": -83.0135248
+    },
+    "height": null,
+    "levels": 4,
+    "osmId": 616413848
+  },
+  {
+    "name": "Fontana Laboratories",
+    "center": {
+      "lat": 40.0033636,
+      "lng": -83.0122134
+    },
+    "height": null,
+    "levels": 5,
+    "osmId": 636732817
+  },
+  {
+    "name": "Theatre, Film and Media Arts Building",
+    "center": {
+      "lat": 40.001745,
+      "lng": -83.0101388
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 693909170
+  },
+  {
+    "name": "Timashev Family Music Building",
+    "center": {
+      "lat": 40.0008852,
+      "lng": -83.0099828
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 693909171
+  },
+  {
+    "name": "Optometry Clinic and Healh Sciences Office Building",
+    "center": {
+      "lat": 39.995345,
+      "lng": -83.014093
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 699283035
+  },
+  {
+    "name": "Wexner Medical Center Garage",
+    "center": {
+      "lat": 39.9931589,
+      "lng": -83.0213756
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 732445629
+  },
+  {
+    "name": "Wexner Medical Center Outpatient Care West Campus",
+    "center": {
+      "lat": 40.0022135,
+      "lng": -83.0352913
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 838647045
+  },
+  {
+    "name": "Pelotonia Research Center",
+    "center": {
+      "lat": 40.005279,
+      "lng": -83.0353303
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 839112214
+  },
+  {
+    "name": "Energy Advancement and Innovation Center",
+    "center": {
+      "lat": 40.0059263,
+      "lng": -83.0348673
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 839112215
+  },
+  {
+    "name": "Frank Stanton Veterinary Spectrum of Care Clinic",
+    "center": {
+      "lat": 40.0010571,
+      "lng": -83.0261577
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 849834795
+  },
+  {
+    "name": "Combined Heat and Power Plant",
+    "center": {
+      "lat": 40.0021642,
+      "lng": -83.0290885
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 876288350
+  },
+  {
+    "name": "University Hospital",
+    "center": {
+      "lat": 39.9949396,
+      "lng": -83.0210455
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 884705648
+  },
+  {
+    "name": "Heminger Hall",
+    "center": {
+      "lat": 39.9936044,
+      "lng": -83.0147763
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 1006746255
+  },
+  {
+    "name": "Coffey Rd Recreation Complex",
+    "center": {
+      "lat": 40.0018152,
+      "lng": -83.0260274
+    },
+    "height": null,
+    "levels": 1,
+    "osmId": 1133883295
+  },
+  {
+    "name": "BMEC Phase 2",
+    "center": {
+      "lat": 40.0034788,
+      "lng": -83.0112854
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 1188557487
+  },
+  {
+    "name": "Daley Family Pavilion",
+    "center": {
+      "lat": 40.0048097,
+      "lng": -83.0163689
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 1299899578
+  },
+  {
+    "name": "Equine Arena",
+    "center": {
+      "lat": 40.0007373,
+      "lng": -83.0288324
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 1306947520
+  },
+  {
+    "name": "Bus Testing Facility",
+    "center": {
+      "lat": 39.99929,
+      "lng": -83.0325936
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 1426092423
+  },
+  {
+    "name": "Mirror Lake Pump House",
+    "center": {
+      "lat": 39.9979711,
+      "lng": -83.013323
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 1450168114
+  },
+  {
+    "name": "W 11th Ave & Worthington St",
+    "center": {
+      "lat": 39.9953949,
+      "lng": -83.0123071
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 1467902488
+  },
+  {
+    "name": "W 11th Ave & Worthington St",
+    "center": {
+      "lat": 39.9955593,
+      "lng": -83.0119742
+    },
+    "height": null,
+    "levels": null,
+    "osmId": 1467902489
+  }
+]
