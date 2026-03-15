@@ -2,7 +2,7 @@ import { useEffect, useRef } from "react";
 import mapboxgl from "mapbox-gl";
 import "mapbox-gl/dist/mapbox-gl.css";
 
-const MAPBOX_TOKEN = "pk.eyJ1IjoiaGFyc2hha2FsIiwiYSI6ImNtbGNraHkxaDA5a3czY3B4djBxdWdwcGgifQ.HIae6FkD_M3TEcWbdfn6Nw";
+const MAPBOX_TOKEN = import.meta.env.VITE_MAPBOX_TOKEN;
 
 // ── Building Data (Manual Catalog) ─────────────────────────────
 // Add building_id mappings as you discover them by clicking
@@ -20,7 +20,7 @@ interface BuildingData {
   height: number;
 }
 
-const BUILDING_DATA = {
+const BUILDING_DATA: Record<string, BuildingData> = {
   791566863: { name: "Building 791566863", electricity: -1, steam: -1, heat: -1, gas: -1, cooling: -1, totalEnergy: -1, height: 5.1 },
   5312215253107225: { name: "Chambers Road", electricity: -1, steam: -1, heat: -1, gas: -1, cooling: -1, totalEnergy: -1, height: 6.341637 },
   791566857: { name: "Building 791566857", electricity: -1, steam: -1, heat: -1, gas: -1, cooling: -1, totalEnergy: -1, height: 5 },
@@ -1176,6 +1176,10 @@ export default function CampusMap({
   useEffect(() => {
     if (!mapContainerRef.current) return;
     if (mapRef.current) return; // Prevent re-initialization
+    if (!MAPBOX_TOKEN) {
+      console.error("Missing VITE_MAPBOX_TOKEN. Add it to your .env file.");
+      return;
+    }
 
     try {
       mapboxgl.accessToken = MAPBOX_TOKEN;
@@ -1229,7 +1233,7 @@ export default function CampusMap({
           const feature = e.features?.[0];
           if (feature) {
             const buildingId = (feature.properties?.building_id || feature.id) as number;
-            if (BUILDING_DATA[buildingId]) {
+            if (BUILDING_DATA[String(buildingId)]) {
               map.getCanvas().style.cursor = "pointer";
             }
           }
@@ -1246,7 +1250,7 @@ export default function CampusMap({
 
           // For building:part features, use properties.building_id, otherwise use feature.id
           const buildingId = (feature.properties?.building_id || feature.id) as number;
-          const data = BUILDING_DATA[buildingId];
+          const data = BUILDING_DATA[String(buildingId)];
 
           if (data) {
             // Known building - show info and fly to it

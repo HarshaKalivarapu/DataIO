@@ -2,6 +2,15 @@
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
+## Environment Setup
+
+This project requires a Mapbox token in an environment variable.
+
+1. Copy `.env.example` to `.env`.
+2. Set `VITE_MAPBOX_TOKEN` in `.env`.
+
+For Vercel, add the same `VITE_MAPBOX_TOKEN` variable in Project Settings -> Environment Variables.
+
 Currently, two official plugins are available:
 
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
